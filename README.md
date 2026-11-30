@@ -6,4 +6,4 @@
 - Tranche: $300/bar, target $1000, buy slippage 12 bps, sell slippage 100 bps
 - Stop: -130 bps, trailing 180 bps from peak (arms at +30 bps)
 
-Grade-local: pending.
+Grade-local: +$12.169817, 23 trades, win rate 9.09%, max DD 0.76%, 0 rejected, fee $2.209315 (2x fees +$9.956551), action_log 9c6f5f2a6d3e27b3c31e90a15ad1f8c4a019dd939505d3c03519c33bdee2455e, L1 regrade reproduced byte for byte.
